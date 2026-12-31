@@ -1,0 +1,6 @@
+{
+  "appId": "com.caphmza.app",
+  "appName": "CAPHMZA",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
